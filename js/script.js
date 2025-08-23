@@ -4,13 +4,13 @@ const searchBtn = document.querySelector("#getPoke");
 
 async function fetchData (url){
    try{
-     const response= await fetch(url);
-     const values= await response.json();
+     const response= await fetch(url); //promise based 3shan keda bst5dem await
+     const values= await response.json(); 
     return values;
-   }
- catch (error) {
-  console.error("error heppenned", error);
-}
+      }
+   catch (error) {
+    console.error("error heppenned", error);
+      }
 
 }
 
